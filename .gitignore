@@ -1,0 +1,26 @@
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+build/
+
+# Per-example secrets — also gitignored locally in each example's
+# .gitignore, but covered here as belt-and-braces.
+**/src/secrets.h
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS detritus
+.DS_Store
+Thumbs.db
+
+# Compiled outputs that shouldn't end up here
+*.o
+*.elf
+*.bin
+*.hex
